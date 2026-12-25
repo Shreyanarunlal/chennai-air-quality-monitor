@@ -76,7 +76,3 @@ This simplified calculation is included only to demonstrate the dashboard interf
 - Add more monitoring locations
 - Improve accessibility and mobile responsiveness
 - Add threshold-based alerts
-
-## License
-
-No license is currently specified. Add a license before allowing others to reuse, modify, or distribute this project.
